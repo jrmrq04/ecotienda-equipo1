@@ -54,4 +54,4 @@
 <p>cd "Ruta del proyecto sin las comillas"/app</p>
 <p>npm run dev</p>
 
-<p>Por último entrar a http://localhost:3000/front</p>
+<p>Por último entrar a <a href="http://localhost:3000/front">http://localhost:3000</a></p>
