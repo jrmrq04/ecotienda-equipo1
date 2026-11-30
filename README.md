@@ -5,6 +5,7 @@
 <h2>Requisitos</h2>
 
 <p>- Node.js con npm en sus últimas versiónes</p>
+<p>- Asegurarse que tenga Next.js instalado en la carpeta</p>
 
 <h2>Pasos para ejecutar</h2>
 
